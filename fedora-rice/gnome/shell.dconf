@@ -1,0 +1,3 @@
+[/]
+favorite-apps=['org.gnome.Nautilus.desktop', 'com.google.Chrome.desktop', 'chatgpt.desktop', 'com.microsoft.VSCode.desktop', 'com.spotify.Client.desktop', 'org.freecad.FreeCAD.desktop', 'com.bambulab.BambuStudio.desktop', 'org.openshot.OpenShot.desktop', 'org.gnome.Software.desktop']
+enabled-extensions=['background-logo@fedorahosted.org', 'widgets@distro.com', 'blur-my-shell@aunetx', 'dash-to-dock@micxgx.gmail.com', 'tilingshell@ferrarodomenico.com', 'hidetopbar@mathieu.bidon.ca']

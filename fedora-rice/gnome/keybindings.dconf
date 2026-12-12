@@ -1,0 +1,6 @@
+[/]
+maximize=@as []
+switch-to-workspace-left=['<Super>Page_Up', '<Super>KP_Prior', '<Super><Alt>Left', '<Control><Alt>Left', '<Control><Super>Left']
+switch-to-workspace-right=['<Super>Page_Down', '<Super>KP_Next', '<Super><Alt>Right', '<Control><Alt>Right', '<Control><Super>Right']
+toggle-fullscreen=['<Super>F11', '<Super><Shift>f']
+unmaximize=@as []
